@@ -1,0 +1,16 @@
+{
+  "id": "/kruSWM/",
+  "name": "SWM Teacher",
+  "short_name": "SWM Teacher",
+  "description": "ระบบสารสนเทศครู SWM",
+  "lang": "th",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "icons": [
+    { "src": "favicon.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "favicon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
