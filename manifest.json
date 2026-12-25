@@ -1,8 +1,8 @@
 {
-  "id": "/kruSWM/",
-  "name": "SWM Teacher",
-  "short_name": "SWM Teacher",
-  "description": "ระบบสารสนเทศครู SWM",
+  "id": "/kruSMW/",
+  "name": "SMW KRU",
+  "short_name": "SMW KRU",
+  "description": "ระบบสารสนเทศครู SMW",
   "lang": "th",
   "start_url": "./",
   "scope": "./",
