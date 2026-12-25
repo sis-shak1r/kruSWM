@@ -1,4 +1,4 @@
-// firebase-messaging-sw.js — วางไว้โฟลเดอร์เดียวกับ index.html (https://sis-shak1r.github.io/kruSWM/)
+// firebase-messaging-sw.js — วางไว้โฟลเดอร์เดียวกับ index.html (https://sis-shak1r.github.io/kruSMW/)
 importScripts('https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js');
 importScripts('https://www.gstatic.com/firebasejs/10.12.2/firebase-messaging-compat.js');
 
@@ -11,7 +11,7 @@ firebase.initializeApp({
   appId: '1:24882421588:web:71eb0f529b0733b9acf2c1'
 });
 
-const APP_URL = 'https://sis-shak1r.github.io/kruSWM/';
+const APP_URL = 'https://sis-shak1r.github.io/kruSMW/';
 const ICON = APP_URL + 'favicon.png';
 
 const messaging = firebase.messaging();
@@ -38,7 +38,7 @@ messaging.onBackgroundMessage((payload) => {
     }
   };
   if (d.image) options.image = d.image;
-  return self.registration.showNotification(d.title || 'SWM Teacher', options);
+  return self.registration.showNotification(d.title || 'SMW Teacher', options);
 });
 
 self.addEventListener('notificationclick', (event) => {
