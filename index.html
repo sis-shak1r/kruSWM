@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <base target="_top">
-  <title>ระบบสารสนเทศ SWM</title>
+  <title>ระบบสารสนเทศ SMW</title>
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
   <meta name="theme-color" content="#2563eb">
   <link rel="manifest" href="manifest.json">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-title" content="SWM Teacher">
+  <meta name="apple-mobile-web-app-title" content="SMW Teacher">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <link rel="icon" type="image/png" href="https://sis-shak1r.github.io/kruSWM/favicon.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="https://sis-shak1r.github.io/kruSWM/favicon.png">
+  <link rel="icon" type="image/png" href="https://sis-shak1r.github.io/kruSMW/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="https://sis-shak1r.github.io/kruSMW/favicon.png">
   <script src="https://cdn.tailwindcss.com"></script>
   <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
   <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -193,9 +193,9 @@
   <!-- ===================== Login ===================== -->
   <div id="loginSection" class="container hidden">
     <div class="flex justify-center mb-6">
-      <img src="https://sis-shak1r.github.io/kruSWM/logoSchool.png" width="125" height="125" alt="School Logo" class="rounded-full object-cover">
+      <img src="https://sis-shak1r.github.io/kruSMW/logoSchool.png" width="125" height="125" alt="School Logo" class="rounded-full object-cover">
     </div>
-    <h2 class="text-3xl font-bold text-center mb-6 link-primary">SWM For Teachers</h2>
+    <h2 class="text-3xl font-bold text-center mb-6 link-primary">SMW For Teachers</h2>
     <form id="loginForm" class="space-y-5">
       <div>
         <label for="username" class="lbl"><i class="fas fa-user mr-2"></i> อีเมล</label>
@@ -207,12 +207,12 @@
       </div>
       <button type="submit" class="btn"><i class="fas fa-sign-in-alt"></i> เข้าสู่ระบบ</button>
       <p class="text-center text-sm mt-4">
-        <a href="https://script.google.com/macros/s/AKfycbz3a39G1h5utMzalWGO8MKrnv7GaffbRdxeEG904WCvPhJgc87o-GRD6T4Zx69usq0K/exec" target="_blank" class="link-primary"><i class="fa fa-arrow-circle-right"></i> สร้างบัญชี/ลืมรหัสผ่าน?</a><br><br>
+        <a href="https://script.google.com/macros/s/AKfycbwozdwjrHNgd9pw8PaFw-ZWanBkmzvZb-21DdEIM2QBFnaLwaLzCEWUWM6YlKc8o2Gc/exec" target="_blank" class="link-primary"><i class="fa fa-arrow-circle-right"></i> สร้างบัญชี/ลืมรหัสผ่าน?</a><br><br>
         <a href="https://script.google.com/macros/s/AKfycbzEjCKD_0-8OViISEFpEbqqEj_lMHmHELrBhBLBbhqEYCf5nV5yEYYuD9GQKMKXOyZC/exec" target="_blank" class="text-red-600 font-semibold"><i class="fa fa-arrow-circle-right"></i> เข้าสู่หน้า ADMIN ที่นี่</a><br><br>
         <a href="https://line.me/ti/p/Dm9wPUHCrq" target="_blank" class="text-green-600 hover:underline"><i class="fab fa-line mr-1"></i> ติดต่อแอดมิน</a>
       </p>
     </form>
-    <footer class="text-center p-4 mt-auto opacity-80"><p class="text-sm">© SIS | SWM School</p></footer>
+    <footer class="text-center p-4 mt-auto opacity-80"><p class="text-sm">© SIS | SMW School</p></footer>
   </div>
 
   <!-- ===================== Main ===================== -->
@@ -321,7 +321,7 @@
       <p id="noDynamicMenusMessage" class="text-center muted hidden mt-4"></p>
     </div>
 
-    <footer class="fixed-footer text-white text-center p-4"><p class="text-sm opacity-90">© SIS | SWM School</p></footer>
+    <footer class="fixed-footer text-white text-center p-4"><p class="text-sm opacity-90">© SIS | SMW School</p></footer>
   </div>
 
   <!-- ===================== Profile ===================== -->
@@ -548,11 +548,11 @@
     // ⚠️ Firebase Console → Project settings → Cloud Messaging → Web Push certificates → Key pair
     const VAPID_KEY = 'BFynaFWweeH3yFMKgbC55FrfPbqRePiSpqcMvp8YLoqiIXqvAqLbqi_sxbfyFUg2nBnbGA2RWT21ubZVo8A2wrs';
 
-    const TOKEN_KEY = 'swm_session_token';
+    const TOKEN_KEY = 'smw_session_token';
     const USER_KEY = 'loggedInUser';
-    const DEVICE_KEY = 'swm_device_id';
-    const SCHOOL_LOGO_URL = 'https://sis-shak1r.github.io/kruSWM/logoSchool.png';
-    const PUSH_ICON = 'https://sis-shak1r.github.io/kruSWM/favicon.png';
+    const DEVICE_KEY = 'smw_device_id';
+    const SCHOOL_LOGO_URL = 'https://sis-shak1r.github.io/kruSMW/logoSchool.png';
+    const PUSH_ICON = 'https://sis-shak1r.github.io/kruSMW/favicon.png';
 
     let loggedInUserId = null;
     let loggedInUserFullName = null;
@@ -794,7 +794,7 @@
           if (viewing) { fetchChatMessages(false); return; }
           if (document.hidden && swReg && Notification.permission === 'granted') {
             // แท็บเปิดอยู่แต่ถูกซ่อน/ไปแอพอื่น: ต้องให้ระบบเครื่องแสดงแจ้งเตือนเอง
-            showSystemNotification(d.title || 'SWM Teacher', {
+            showSystemNotification(d.title || 'SMW Teacher', {
               body: toPlain(d.body || ''), tag: 'c-' + d.roomId, renotify: true,
               image: d.image || undefined,
               data: { type: 'chat', roomId: d.roomId || '', link: d.link || '' }
@@ -808,7 +808,7 @@
         showInAppToast(d);
         try {
           if (swReg && Notification.permission === 'granted') {
-            swReg.showNotification(d.title || 'SWM Teacher', {
+            swReg.showNotification(d.title || 'SMW Teacher', {
               body: toPlain(d.body || ''), icon: PUSH_ICON, badge: PUSH_ICON,
               tag: 'n-' + (d.notificationId || Date.now()),
               data: { id: d.notificationId || '', link: d.link || '', type: 'notification' }
